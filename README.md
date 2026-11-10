@@ -225,6 +225,7 @@ Note: I started to put AI papers into other categories as well, since its gettin
 ### Papers/Thesis
 | Year | Title | Author | Link | Github/PoC  |
 | --- | --- | --- | --- | --- |
+| 2026 | SPARSEBLEED: Bypassing Attribute-Inference Defenses via Sparsity Optimizations | Darsh Asher, Farshad Dizani, Joshua Kalyanapu, Ro Cammarota, Aydin Aysu, Samira Mirbagher Ajorpaz | [Link](https://arxiv.org/abs/2610.38110) | --- |
 | 2026 | FeatureBleed: Inferring Private Enriched Attributes From Sparsity-Optimized AI Accelerators | Darsh Asher, Farshad Dizani, Joshua Kalyanapu, Rosario Cammarota, Aydin Aysu, Samira Mirbagher Ajorpaz | [Link](https://arxiv.org/pdf/2602.18304) | --- |
 | 2025 | GateBleed: Exploiting On-Core Accelerator Power Gating for High Performance and Stealthy Attacks on AI | Joshua Kalyanapu, Farshad Dizani, Darsh Asher, Azam Ghanbari, Rosario Cammarota, Aydin Aysu, Samira Mirbagher Ajorpaz | [Link](https://arxiv.org/pdf/2507.17033) | [Github](https://github.com/jkalya/gatebleed) |
 | 2025 | Exploiting Intel AMX Power Gating | Joshua Kalyanapu, Farshad Dizani, Azam Ghanbari, Darsh Asher, Samira Mirbagher Ajorpaz | [Link](https://doi.org/10.1109/LCA.2025.3555183) | --- |
